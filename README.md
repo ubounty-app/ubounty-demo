@@ -118,6 +118,11 @@ The page shows:
 
 ## How Developers Claim Bounties
 
+## E2E Demo Video Script
+
+If you need to record a short end-to-end demo (fund 2192 PR merge 2192 allocation 2192 payout), see: `docs/E2E_VIDEO_DEMO_SCRIPT.md`.
+
+
 ### 1. Discover Bounty
 - Browse [ubounty.ai/bounties](https://ubounty.ai/bounties)
 - See UBounty bot comment on GitHub issues
