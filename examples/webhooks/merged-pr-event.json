@@ -1,0 +1,25 @@
+{
+  "action": "closed",
+  "number": 42,
+  "repository": {
+    "full_name": "ubounty-app/ubounty-demo"
+  },
+  "sender": {
+    "login": "example-contributor"
+  },
+  "pull_request": {
+    "number": 42,
+    "state": "closed",
+    "merged": true,
+    "title": "docs: add e2e payout flow template",
+    "body": "This PR adds a reproducible demo artifact for payout checks. Fixes #13",
+    "merged_at": "2026-02-23T01:00:00Z",
+    "html_url": "https://github.com/ubounty-app/ubounty-demo/pull/42",
+    "user": {
+      "login": "example-contributor"
+    },
+    "merged_by": {
+      "login": "ubounty-app"
+    }
+  }
+}

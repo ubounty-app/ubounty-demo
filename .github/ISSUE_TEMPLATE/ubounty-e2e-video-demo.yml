@@ -1,0 +1,56 @@
+name: UBounty E2E Validation Report
+description: Report an end-to-end payout validation after a bounty PR is merged.
+title: "E2E validation report: <issue-id>"
+labels:
+  - video-demo
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to report one complete developer-side payout run.
+  - type: input
+    id: issue_url
+    attributes:
+      label: GitHub issue URL
+      description: The funded issue that was completed.
+      placeholder: https://github.com/ubounty-app/ubounty-demo/issues/13
+    validations:
+      required: true
+  - type: input
+    id: pr_url
+    attributes:
+      label: Merged PR URL
+      description: PR must include `Fixes #<issue>` in body.
+      placeholder: https://github.com/ubounty-app/ubounty-demo/pull/16
+    validations:
+      required: true
+  - type: input
+    id: bounty_url
+    attributes:
+      label: UBounty page URL
+      placeholder: https://ubounty.ai/ubounty/ubounty-app/ubounty-demo/13
+    validations:
+      required: true
+  - type: input
+    id: wallet
+    attributes:
+      label: Base wallet for payout
+      placeholder: 0x...
+    validations:
+      required: true
+  - type: input
+    id: payout_tx
+    attributes:
+      label: Payout transaction hash
+      description: Add BaseScan URL once paid.
+      placeholder: https://basescan.org/tx/0x...
+    validations:
+      required: false
+  - type: textarea
+    id: friction
+    attributes:
+      label: 3-5 sentence experience note
+      description: What worked, what was confusing, and suggested improvements.
+      placeholder: Payment arrived in X minutes. One friction point was ...
+    validations:
+      required: true
