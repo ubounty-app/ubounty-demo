@@ -237,3 +237,17 @@ No! Developers receive 100% of allocated amount. Gas fees paid by platform.
 *Powered by x402 protocol | Built on Base | Instant USDC payments* ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## Issue #13 Deliverables
+
+To support the "Video e2e demo for Ubounty" bounty (#13), this repo now includes:
+
+- `docs/issue13-e2e-video-script.md` — a 15–30s recording script with shot-by-shot guidance and acceptance checklist
+- `.github/ISSUE_TEMPLATE/ubounty-e2e-video-demo.yml` — standardized issue template for demo submissions and payout reports
+- `scripts/validate-issue13-deliverables.sh` — quick validation script for required artifacts
+
+Run validation:
+
+```bash
+./scripts/validate-issue13-deliverables.sh
+```

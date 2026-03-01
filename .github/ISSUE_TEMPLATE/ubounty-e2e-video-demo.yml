@@ -1,0 +1,68 @@
+name: UBounty E2E Video Demo Submission
+about: Standardized issue template for recording and validating the x402 + GitHub hook + payout flow
+title: "[E2E Demo] <short title>"
+labels:
+  - video-demo
+  - x402
+  - github-hook
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for issue #13 style submissions. Keep details concise and reproducible.
+
+  - type: input
+    id: github_issue
+    attributes:
+      label: GitHub issue URL
+      description: The issue this demo validates
+      placeholder: https://github.com/owner/repo/issues/13
+    validations:
+      required: true
+
+  - type: input
+    id: pr_url
+    attributes:
+      label: Pull request URL
+      description: PR that includes the demo deliverables
+      placeholder: https://github.com/owner/repo/pull/123
+    validations:
+      required: true
+
+  - type: input
+    id: video_url
+    attributes:
+      label: Video URL or artifact path
+      placeholder: examples/video/issue13-e2e-demo.mp4
+    validations:
+      required: true
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Validation checklist
+      value: |
+        - [ ] Shows bounty creation screen
+        - [ ] Shows x402 payment modal
+        - [ ] Shows merged PR linkage (`Fixes #...`)
+        - [ ] Shows payout allocation decision
+        - [ ] Shows developer wallet setup
+        - [ ] Video length is 15–30 seconds
+    validations:
+      required: true
+
+  - type: textarea
+    id: report
+    attributes:
+      label: 3–5 sentence experience report
+      description: Mention any friction points and whether payout flow was clear
+    validations:
+      required: true
+
+  - type: input
+    id: wallet
+    attributes:
+      label: Base wallet for payout
+      placeholder: 0x...
+    validations:
+      required: true
