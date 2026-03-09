@@ -118,6 +118,16 @@ The page shows:
 
 ## How Developers Claim Bounties
 
+## E2E Demo Kit
+
+If you need to record the full creator-to-contributor flow, use the recording kit in [docs/E2E_DEMO_KIT.md](docs/E2E_DEMO_KIT.md).
+It includes:
+
+- a maintainer shot list
+- a contributor shot list
+- on-screen caption copy
+- a final verification checklist for x402 funding, merge detection, allocation, and payout
+
 ### 1. Discover Bounty
 - Browse [ubounty.ai/bounties](https://ubounty.ai/bounties)
 - See UBounty bot comment on GitHub issues
