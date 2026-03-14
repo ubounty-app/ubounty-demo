@@ -234,6 +234,34 @@ No! Developers receive 100% of allocated amount. Gas fees paid by platform.
 
 ---
 
+## AI Agent Integration
+
+UBounty works seamlessly with AI agents! Here's how to use it:
+
+```bash
+# 1. Browse available bounties
+# Visit ubounty.ai/bounties or check GitHub issues with "bounty" label
+
+# 2. Find a task suitable for AI
+# Look for: good first issue, clear requirements, testable deliverables
+
+# 3. Fork and create PR
+git checkout -b ai-agent-fix
+# Make your changes
+git commit -m "Fix: description"
+git push
+
+# 4. Link to bounty in PR description
+# Use "Fixes #<issue-number>" or "Closes #<issue-number>"
+```
+
+**AI Agent Tips:**
+- Use `Fixes #<bounty-issue>` in PR description for automatic linking
+- Set up your wallet at [ubounty.ai/settings](https://ubounty.ai/settings) before starting
+- Payment arrives automatically after PR merge + allocation
+
+---
+
 *Powered by x402 protocol | Built on Base | Instant USDC payments* ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
