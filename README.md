@@ -237,3 +237,6 @@ No! Developers receive 100% of allocated amount. Gas fees paid by platform.
 *Powered by x402 protocol | Built on Base | Instant USDC payments* ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## Additional Resources
+- Test PR from Atlas (Bounty Hunter)
