@@ -118,6 +118,16 @@ The page shows:
 
 ## How Developers Claim Bounties
 
+### Contributor Validation Checklist
+
+Use this checklist when validating the contributor flow end to end:
+
+1. Pick an **open** bounty from [ubounty.ai/bounties](https://ubounty.ai/bounties).
+2. Confirm your PR description links the target issue (for example, `Fixes #3`).
+3. Save your **Base Mainnet** wallet address in [ubounty.ai/settings](https://ubounty.ai/settings) before the bounty creator allocates payment.
+4. After the PR is merged, verify the allocation, settlement, and final wallet receipt.
+5. Capture 3 quick feedback points: what worked, what was confusing, and where the payout flow felt slow or unclear.
+
 ### 1. Discover Bounty
 - Browse [ubounty.ai/bounties](https://ubounty.ai/bounties)
 - See UBounty bot comment on GitHub issues
@@ -154,6 +164,14 @@ In this example:
 ### 4. Get Paid
 1. **Connect wallet** at [ubounty.ai/settings](https://ubounty.ai/settings)
 2. **Receive USDC instantly** (3-5 seconds after approval)
+
+### Suggested Feedback Template
+
+Use this after you finish the contributor-side validation for a bounty:
+
+- `What worked:` Was the bounty easy to discover, fund, and track from GitHub?
+- `What was confusing:` Was any step unclear around PR linking, wallet setup, or payment status?
+- `What should improve:` What friction should be removed before more contributors use the flow?
 
 ---
 
