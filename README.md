@@ -230,6 +230,7 @@ No! Developers receive 100% of allocated amount. Gas fees paid by platform.
 - **Website:** [ubounty.ai](https://ubounty.ai)
 - **Full Docs:** [ProductFeatures](https://github.com/ubounty-app/ProductFeatures)
 - **X402 + GitHub Hook Demo Kit:** [docs/issue-13-x402-github-hook-demo.md](docs/issue-13-x402-github-hook-demo.md)
+- **Issue #13 Walkthrough GIF:** [docs/assets/issue-13-x402-github-hook-demo.gif](docs/assets/issue-13-x402-github-hook-demo.gif)
 - **BaseScan:** [basescan.org](https://basescan.org)
 - **Support:** hello@ubounty.ai
 

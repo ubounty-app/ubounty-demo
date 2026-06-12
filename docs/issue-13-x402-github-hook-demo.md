@@ -9,6 +9,11 @@ USDC to the developer wallet.
 
 Use a 1920x1080 browser recording and keep each step short.
 
+Ready-to-review walkthrough asset: [issue-13-x402-github-hook-demo.gif](assets/issue-13-x402-github-hook-demo.gif).
+It uses the repository's existing UBounty screenshots and runs as a 16-second
+loop for maintainers who want a quick visual check before recording a narrated
+browser video.
+
 | Time | Screen | Narration |
 |---:|---|---|
 | 0-4s | UBounty create page | "Paste a public GitHub issue URL and let UBounty analyze the bounty." |
@@ -17,6 +22,18 @@ Use a 1920x1080 browser recording and keep each step short.
 | 12-17s | Pull request description | "The contributor opens a PR with `Fixes #13` so the GitHub hook can link it." |
 | 17-22s | Merged PR / UBounty decision screen | "After merge, the bounty creator allocates the payout to the merged PR." |
 | 22-27s | Developer wallet settings | "The developer saves a Base wallet address and receives USDC after approval." |
+
+To regenerate the GIF from the source screenshots:
+
+```bash
+convert -delay 400 -loop 0 \
+  01.create-bounty.png \
+  02.x402payment.png \
+  03.making-payment-decision.png \
+  04.dev-Wallet-setting.png \
+  -resize 960x -layers Optimize \
+  docs/assets/issue-13-x402-github-hook-demo.gif
+```
 
 ## GitHub Issue Template
 
@@ -104,4 +121,3 @@ fields are enough to explain the integration boundary:
   timing so contributors know when payout can still happen.
 - After payment, the issue or PR thread should include the BaseScan transaction so
   future contributors can verify the end-to-end path.
-
