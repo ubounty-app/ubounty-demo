@@ -237,3 +237,8 @@ No! Developers receive 100% of allocated amount. Gas fees paid by platform.
 *Powered by x402 protocol | Built on Base | Instant USDC payments* ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Issue #13 demo
+
+See [demos/issue-13/README.md](demos/issue-13/README.md) for the x402 + GitHub hook E2E slideshow demo.
