@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UBounty E2E Demo — X402 payment + GitHub hook (#13)</title>
+  <style>
+    :root { color-scheme: dark; font-family: ui-sans-serif, system-ui, sans-serif; }
+    body { margin: 0; background: #0b1220; color: #e8eefc; }
+    header { padding: 1rem 1.25rem; border-bottom: 1px solid #243049; }
+    h1 { margin: 0 0 .35rem; font-size: 1.25rem; }
+    .meta { opacity: .8; font-size: .9rem; }
+    .stage { max-width: 960px; margin: 1rem auto; padding: 0 1rem 2rem; }
+    figure { margin: 0 0 1rem; background: #121a2b; border: 1px solid #243049; border-radius: 12px; overflow: hidden; }
+    img { display: block; width: 100%; height: auto; }
+    figcaption { padding: .75rem 1rem; border-top: 1px solid #243049; }
+    .controls { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0; }
+    button { background: #3b82f6; color: white; border: 0; border-radius: 8px; padding: .55rem .9rem; cursor: pointer; }
+    button.secondary { background: #334155; }
+    .step { display: none; }
+    .step.active { display: block; }
+    code { background: #1e293b; padding: .1rem .35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UBounty E2E Demo (Issue #13)</h1>
+    <div class="meta">Base USDC · x402 payment · GitHub hook · filtede98</div>
+  </header>
+  <main class="stage">
+    <p>Autoplay walkthrough of bounty creation → x402 paywall → payment decision → developer wallet settings. Open this file in a browser and press <strong>Play</strong>.</p>
+    <div class="controls">
+      <button id="play">Play</button>
+      <button id="prev" class="secondary">Prev</button>
+      <button id="next" class="secondary">Next</button>
+      <span id="pos" class="meta"></span>
+    </div>
+
+    <section class="step active" data-i="0">
+      <figure>
+        <img src="../../01.create-bounty.png" alt="Create bounty" />
+        <figcaption><strong>1. Create bounty</strong> — poster opens the funded GitHub issue flow and sets a USDC amount on Base.</figcaption>
+      </figure>
+    </section>
+    <section class="step" data-i="1">
+      <figure>
+        <img src="../../02.x402payment.png" alt="x402 payment" />
+        <figcaption><strong>2. x402 payment</strong> — paywall / Payment Required surfaces; wallet prepares USDC transfer on Base.</figcaption>
+      </figure>
+    </section>
+    <section class="step" data-i="2">
+      <figure>
+        <img src="../../03.making-payment-decision.png" alt="Payment decision" />
+        <figcaption><strong>3. Payment decision</strong> — funder confirms the exact escrow amount; funds lock for the issue.</figcaption>
+      </figure>
+    </section>
+    <section class="step" data-i="3">
+      <figure>
+        <img src="../../04.dev-Wallet-setting.png" alt="Developer wallet" />
+        <figcaption><strong>4. GitHub hook + wallet</strong> — solver links GitHub ↔ Base wallet so merged PR can settle USDC automatically.</figcaption>
+      </figure>
+    </section>
+
+    <h2>Acceptance mapping</h2>
+    <ul>
+      <li>Video-style demo shows each step of bounty creation, payment, and hook activation (slideshow above).</li>
+      <li>Payment path is x402 on Base USDC (screens 2–3).</li>
+      <li>GitHub hook / wallet linking shown (screen 4).</li>
+    </ul>
+    <p>Payout wallet (challenge): <code>0x1e169a5d39F1C31d741B26467e802031eBcD722f</code></p>
+  </main>
+  <script>
+    const steps = [...document.querySelectorAll('.step')];
+    let i = 0, timer = null;
+    const pos = document.getElementById('pos');
+    function show(n) {
+      i = (n + steps.length) % steps.length;
+      steps.forEach((el, idx) => el.classList.toggle('active', idx === i));
+      pos.textContent = `Step ${i + 1} / ${steps.length}`;
+    }
+    document.getElementById('prev').onclick = () => show(i - 1);
+    document.getElementById('next').onclick = () => show(i + 1);
+    document.getElementById('play').onclick = () => {
+      if (timer) { clearInterval(timer); timer = null; document.getElementById('play').textContent = 'Play'; return; }
+      document.getElementById('play').textContent = 'Pause';
+      timer = setInterval(() => show(i + 1), 2500);
+    };
+    show(0);
+  </script>
+</body>
+</html>
